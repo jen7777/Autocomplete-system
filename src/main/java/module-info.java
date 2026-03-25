@@ -7,3 +7,5 @@ module com.example.autocomplete {
     opens com.example.autocomplete to javafx.fxml;
     exports com.example.autocomplete;
 }
+
+//test
